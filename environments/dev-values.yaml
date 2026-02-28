@@ -1,0 +1,9 @@
+replicaCount: 1
+
+image:
+  repository: sampatta123/drftest
+  tag: "v1"
+
+service:
+  type: ClusterIP
+  port: 80
